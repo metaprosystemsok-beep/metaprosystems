@@ -2,15 +2,17 @@ INSERT INTO public.gastos (
   fecha,
   sector,
   detalle,
-  total
+  pagos,
+  numero_orden,
+  importe,
+  fecha_pago
 )
-SELECT
-  {{ DatePicker5.formattedDate ? DatePicker5.formattedDate : null }}::date,
-  NULLIF(TRIM({{ Input1.text || '' }}), ''),
-  NULLIF(TRIM({{ Input3.text || '' }}), ''),
-  NULLIF({{ Input2.text || '' }}, '')::numeric
-WHERE
-  {{ DatePicker5.formattedDate ? true : false }}
-  AND LENGTH(TRIM({{ Input1.text || '' }})) > 0
-  AND LENGTH(TRIM({{ Input3.text || '' }})) > 0
-  AND {{ Number(Input2.text) > 0 }};
+VALUES (
+  {{ DatePicker5.formattedDate ? "'" + DatePicker5.formattedDate + "'" : 'NULL' }}::date,
+  {{ (Input1.text || '').trim() ? "'" + (Input1.text || '').trim().split("'").join("''") + "'" : 'NULL' }},
+  {{ (Input3.text || '').trim() ? "'" + (Input3.text || '').trim().split("'").join("''") + "'" : 'NULL' }},
+  {{ Number(String(Input2.text || '').replace(/[^0-9.-]/g, '')) || 0 }},
+  {{ (Input5.text || '').trim() ? "'" + (Input5.text || '').trim().split("'").join("''") + "'" : 'NULL' }},
+  {{ Number(String(Input4.text || '').replace(/[^0-9.-]/g, '')) || 0 }},
+  {{ DatePicker8.formattedDate ? "'" + DatePicker8.formattedDate + "'" : 'NULL' }}::date
+);

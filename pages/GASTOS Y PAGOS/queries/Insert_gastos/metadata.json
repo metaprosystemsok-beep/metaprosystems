@@ -5,12 +5,12 @@
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "INSERT INTO public.gastos (\n  fecha,\n  sector,\n  detalle,\n  total\n)\nSELECT\n  {{ DatePicker5.formattedDate ? DatePicker5.formattedDate : null }}::date,\n  NULLIF(TRIM({{ Input1.text || '' }}), ''),\n  NULLIF(TRIM({{ Input3.text || '' }}), ''),\n  NULLIF({{ Input2.text || '' }}, '')::numeric\nWHERE\n  {{ DatePicker5.formattedDate ? true : false }}\n  AND LENGTH(TRIM({{ Input1.text || '' }})) > 0\n  AND LENGTH(TRIM({{ Input3.text || '' }})) > 0\n  AND {{ Number(Input2.text) > 0 }};",
+      "body": "INSERT INTO public.gastos (\n  fecha,\n  sector,\n  detalle,\n  pagos,\n  numero_orden,\n  importe,\n  fecha_pago\n)\nVALUES (\n  {{ DatePicker5.formattedDate ? \"'\" + DatePicker5.formattedDate + \"'\" : 'NULL' }}::date,\n  {{ (Input1.text || '').trim() ? \"'\" + (Input1.text || '').trim().split(\"'\").join(\"''\") + \"'\" : 'NULL' }},\n  {{ (Input3.text || '').trim() ? \"'\" + (Input3.text || '').trim().split(\"'\").join(\"''\") + \"'\" : 'NULL' }},\n  {{ Number(String(Input2.text || '').replace(/[^0-9.-]/g, '')) || 0 }},\n  {{ (Input5.text || '').trim() ? \"'\" + (Input5.text || '').trim().split(\"'\").join(\"''\") + \"'\" : 'NULL' }},\n  {{ Number(String(Input4.text || '').replace(/[^0-9.-]/g, '')) || 0 }},\n  {{ DatePicker8.formattedDate ? \"'\" + DatePicker8.formattedDate + \"'\" : 'NULL' }}::date\n);",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [
         {
-          "value": true
+          "value": false
         }
       ],
       "timeoutInMillisecond": 10000

@@ -106,6 +106,9 @@
     },
     {
       "key": "primaryColumns.id_productos.computedValue"
+    },
+    {
+      "key": "primaryColumns.nombre_producto.buttonLabel"
     }
   ],
   "dynamicPropertyPathList": [
@@ -114,6 +117,9 @@
     },
     {
       "key": "onRowSelected"
+    },
+    {
+      "key": "primaryColumns.nombre_producto.onClick"
     }
   ],
   "dynamicTriggerPathList": [
@@ -128,6 +134,9 @@
     },
     {
       "key": "onRowSelected"
+    },
+    {
+      "key": "primaryColumns.nombre_producto.onClick"
     }
   ],
   "enableClientSideSearch": true,
@@ -270,10 +279,12 @@
       "alias": "nombre_producto",
       "allowCellWrapping": false,
       "allowSameOptionsInNewRow": true,
+      "buttonLabel": "{{(() => { const tableData = ventas_y_finanzas.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"nombre_producto\"])) : currentRow[\"nombre_producto\"] })()}}",
       "cellBackground": "#18181b",
       "columnType": "text",
       "computedValue": "{{(() => { const tableData = ventas_y_finanzas.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"nombre_producto\"])) : nombre_producto })()}}",
       "currencyCode": "USD",
+      "customAlias": "",
       "decimals": 0,
       "enableFilter": true,
       "enableSort": true,
@@ -291,6 +302,7 @@
       "isVisible": true,
       "label": "nombre_producto",
       "notation": "standard",
+      "onClick": "(() => {\n  storeValue(\"modoEdicion\", true);\n  showModal(\"Modal1\");\n})()",
       "originalId": "nombre_producto",
       "sticky": "",
       "textColor": "#86efac",

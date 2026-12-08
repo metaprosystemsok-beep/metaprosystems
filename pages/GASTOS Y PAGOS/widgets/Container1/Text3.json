@@ -1,7 +1,7 @@
 {
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 18,
+  "bottomRow": 16,
   "dynamicBindingPathList": [
     {
       "key": "truncateButtonColor"
@@ -43,10 +43,10 @@
   "responsiveBehavior": "fill",
   "rightColumn": 42,
   "shouldTruncate": false,
-  "text": "{{\n  (Select_public_gastos1.data || [])\n    .filter(r => {\n      const f = String(r.fecha || \"\").slice(0, 10);\n      const desdeOk = !DatePicker7.formattedDate || f >= DatePicker7.formattedDate;\n      const hastaOk = !DatePicker6.formattedDate || f <= DatePicker6.formattedDate;\n      const detalleOk = !Select1.selectedOptionValue || r.detalle === Select1.selectedOptionValue;\n      return desdeOk && hastaOk && detalleOk;\n    })\n    .reduce((acc, r) => acc + Number(r.total || 0), 0)\n    .toLocaleString(\"es-AR\")\n}}",
+  "text": "{{\n  (Select_public_gastos1.data || [])\n    .filter(r => {\n      const f = String(r.fecha || \"\").slice(0, 10);\n      const desdeOk = !DatePicker7.formattedDate || f >= DatePicker7.formattedDate;\n      const hastaOk = !DatePicker6.formattedDate || f <= DatePicker6.formattedDate;\n      const detalleOk = !Select1.selectedOptionValue || r.detalle === Select1.selectedOptionValue;\n      return desdeOk && hastaOk && detalleOk;\n    })\n    .reduce((acc, r) => acc + Number(r.pagos || 0), 0)\n    .toLocaleString(\"es-AR\")\n}}",
   "textAlign": "LEFT",
   "textColor": "#ef4444",
-  "topRow": 13,
+  "topRow": 11,
   "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
   "type": "TEXT_WIDGET",
   "version": 1,

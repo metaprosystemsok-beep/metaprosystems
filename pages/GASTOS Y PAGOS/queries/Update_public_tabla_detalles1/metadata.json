@@ -5,7 +5,7 @@
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "UPDATE public.tabla_detalles SET \"fecha\"= '{{Tabla_detalle.updatedRow.fecha}}', \"detalle\"= '{{Tabla_detalle.updatedRow.detalle}}', \"total\"= '{{Tabla_detalle.updatedRow.total}}' WHERE \"id\"= {{Tabla_detalle.updatedRow.id}};",
+      "body": "UPDATE public.tabla_detalles SET \"fecha\"= '{{Tabla_detalle.updatedRow.fecha}}', \"detalle\"= '{{Tabla_detalle.updatedRow.detalle}}', \"total\"= '{{Tabla_detalle.updatedRow.pagos}}' WHERE \"id\"= {{Tabla_detalle.updatedRow.id}};",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [

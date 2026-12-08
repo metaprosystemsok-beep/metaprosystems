@@ -1,7 +1,10 @@
 UPDATE public.gastos
 SET
-  fecha = {{ DatePicker5.formattedDate }},
-  sector = {{ Input1.text }},
-  detalle = {{ Input3.text }},
-  total = {{ Number(Input2.text) }}
-WHERE id = {{ Tabla_gastos.selectedRow.id }};
+  fecha = {{ DatePicker5.formattedDate ? "'" + DatePicker5.formattedDate + "'" : 'NULL' }}::date,
+  sector = {{ (Input1.text || '').trim() ? "'" + (Input1.text || '').trim().split("'").join("''") + "'" : 'NULL' }},
+  detalle = {{ (Input3.text || '').trim() ? "'" + (Input3.text || '').trim().split("'").join("''") + "'" : 'NULL' }},
+  pagos = {{ Number(String(Input2.text || '').replace(/[^0-9.-]/g, '')) || 0 }},
+  numero_orden = {{ (Input5.text || '').trim() ? "'" + (Input5.text || '').trim().split("'").join("''") + "'" : 'NULL' }},
+  importe = {{ Number(String(Input4.text || '').replace(/[^0-9.-]/g, '')) || 0 }},
+  fecha_pago = {{ DatePicker8.formattedDate ? "'" + DatePicker8.formattedDate + "'" : 'NULL' }}::date
+WHERE id = {{ Number(Tabla_gastos.selectedRow.id) }};

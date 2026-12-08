@@ -8,7 +8,7 @@
   "children": [
     {
       "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-      "bottomRow": 280,
+      "bottomRow": 340,
       "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
       "canExtend": true,
       "detachFromLayout": true,
@@ -29,7 +29,7 @@
       "leftColumn": 0,
       "maxDynamicHeight": 9000,
       "minDynamicHeight": 4,
-      "minHeight": 280,
+      "minHeight": 346,
       "minWidth": 450,
       "mobileBottomRow": 240,
       "mobileLeftColumn": 0,
@@ -63,7 +63,7 @@
       "key": "onClose"
     }
   ],
-  "height": 280,
+  "height": 346,
   "isCanvas": true,
   "isLoading": false,
   "key": "dbepkai805",
@@ -87,5 +87,5 @@
   "version": 2,
   "widgetId": "qb494n7bde",
   "widgetName": "Modal1",
-  "width": 580
+  "width": 578
 }

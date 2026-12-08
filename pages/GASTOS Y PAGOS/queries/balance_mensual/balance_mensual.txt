@@ -7,7 +7,7 @@ SELECT
   ), 0)
   -
   COALESCE((
-    SELECT SUM(CAST(total AS NUMERIC))
+    SELECT SUM(CAST(pagos AS NUMERIC))
     FROM public.gastos
     WHERE ('{{ DatePicker7.formattedDate || "" }}' = '' OR CAST(fecha AS DATE) >= CAST('{{ DatePicker7.formattedDate || "" }}' AS DATE))
       AND ('{{ DatePicker6.formattedDate || "" }}' = '' OR CAST(fecha AS DATE) <= CAST('{{ DatePicker6.formattedDate || "" }}' AS DATE))
