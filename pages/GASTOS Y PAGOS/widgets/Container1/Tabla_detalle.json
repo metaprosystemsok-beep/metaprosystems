@@ -5,7 +5,7 @@
   "borderColor": "#E0DEDE",
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
   "borderWidth": "1",
-  "bottomRow": 110,
+  "bottomRow": 113,
   "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
   "cachedTableData": {},
   "canFreezeColumn": true,
@@ -45,7 +45,11 @@
   "columnUpdatedAt": 1796747813262,
   "columnWidthMap": {
     "detalle": 111,
-    "numero_orden": 140
+    "fecha": 110,
+    "fecha_pago": 132,
+    "importe": 115,
+    "numero_orden": 140,
+    "pagos": 120
   },
   "customIsLoading": false,
   "customIsLoadingValue": "",

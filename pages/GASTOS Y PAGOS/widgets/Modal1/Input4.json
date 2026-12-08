@@ -5,7 +5,7 @@
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
   "bottomRow": 25,
   "boxShadow": "none",
-  "defaultText": "{{ appsmith.store.modoGasto === \"editar\" ? Tabla_gastos.selectedRow.importe : \"\" }}",
+  "defaultText": "{{ appsmith.store.modoGasto === \"editar\" ? (Tabla_gastos.selectedRow?.importe ?? \"\") : \"\" }}",
   "dynamicBindingPathList": [
     {
       "key": "accentColor"

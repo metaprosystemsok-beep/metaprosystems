@@ -9,6 +9,6 @@ SELECT
   COALESCE((
     SELECT SUM(CAST(pagos AS NUMERIC))
     FROM public.gastos
-    WHERE ('{{ DatePicker7.formattedDate || "" }}' = '' OR CAST(fecha AS DATE) >= CAST('{{ DatePicker7.formattedDate || "" }}' AS DATE))
-      AND ('{{ DatePicker6.formattedDate || "" }}' = '' OR CAST(fecha AS DATE) <= CAST('{{ DatePicker6.formattedDate || "" }}' AS DATE))
+    WHERE ('{{ DatePicker7.formattedDate || "" }}' = '' OR CAST(fecha_pago AS DATE) >= CAST('{{ DatePicker7.formattedDate || "" }}' AS DATE))
+      AND ('{{ DatePicker6.formattedDate || "" }}' = '' OR CAST(fecha_pago AS DATE) <= CAST('{{ DatePicker6.formattedDate || "" }}' AS DATE))
   ), 0) AS resultado;
