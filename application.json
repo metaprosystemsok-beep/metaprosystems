@@ -77,6 +77,18 @@
     {
       "id": "GASTOS Y PAGOS",
       "isDefault": false
+    },
+    {
+      "id": "FACTURACION Y COMPRO",
+      "isDefault": false
+    },
+    {
+      "id": "CONCILIACION",
+      "isDefault": false
+    },
+    {
+      "id": "POSVENTA LOGISTICA",
+      "isDefault": false
     }
   ],
   "unpublishedAppLayout": {

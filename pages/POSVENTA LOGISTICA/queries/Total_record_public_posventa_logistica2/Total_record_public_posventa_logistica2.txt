@@ -1,0 +1,1 @@
+SELECT COUNT(*) from public.posventa_logistica where cliente ilike '%{{Table1.searchText}}%';

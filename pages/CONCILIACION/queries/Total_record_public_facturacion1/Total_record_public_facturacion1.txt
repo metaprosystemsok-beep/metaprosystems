@@ -1,0 +1,1 @@
+SELECT COUNT(*) from public.facturacion where cliente ilike '%{{Table1.searchText}}%';

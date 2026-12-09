@@ -1,0 +1,1 @@
+SELECT COUNT(*) from public.conciliacion where cliente ilike '%{{Table1.searchText}}%';
