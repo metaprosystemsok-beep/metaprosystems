@@ -85,9 +85,6 @@
       "key": "primaryColumns.EditActions1.discardBorderRadius"
     },
     {
-      "key": "primaryColumns.EditActions1.isDiscardDisabled"
-    },
-    {
       "key": "primaryColumns.fecha.computedValue"
     },
     {
@@ -190,7 +187,7 @@
       "isCellVisible": true,
       "isDerived": true,
       "isDisabled": false,
-      "isDiscardDisabled": "{{Tabla_detalle.processedTableData.map((currentRow, currentIndex) => ( !Tabla_detalle.updatedRowIndices.includes(currentIndex)))}}",
+      "isDiscardDisabled": "false",
       "isDiscardVisible": true,
       "isEditable": false,
       "isSaveDisabled": "false",
