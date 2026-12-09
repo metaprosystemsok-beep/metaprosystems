@@ -16,12 +16,12 @@ AND (
 )
 AND (
   '{{ DatePicker7.formattedDate || "" }}' = ''
-  OR CAST(fecha AS DATE) >= CAST('{{ DatePicker7.formattedDate || "" }}' AS DATE)
+  OR CAST(fecha_pago AS DATE) >= CAST('{{ DatePicker7.formattedDate || "" }}' AS DATE)
 )
 AND (
   '{{ DatePicker6.formattedDate || "" }}' = ''
-  OR CAST(fecha AS DATE) <= CAST('{{ DatePicker6.formattedDate || "" }}' AS DATE)
+  OR CAST(fecha_pago AS DATE) <= CAST('{{ DatePicker6.formattedDate || "" }}' AS DATE)
 )
-ORDER BY CAST(fecha AS DATE) DESC
+ORDER BY CAST(fecha_pago AS DATE) DESC
 LIMIT {{ Tabla_detalle.pageSize || 10 }}
 OFFSET {{ ((Tabla_detalle.pageNo || 1) - 1) * (Tabla_detalle.pageSize || 10) }};
