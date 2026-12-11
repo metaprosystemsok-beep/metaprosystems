@@ -44,7 +44,7 @@
   "responsiveBehavior": "fill",
   "rightColumn": 31,
   "shouldTruncate": false,
-  "text": "{{ (Select_public_conciliacion1.data || []).reduce((acc, r) => acc + (Number(r.monto_conciliado) || 0), 0) }}",
+  "text": "{{ (Table1.tableData || []).reduce((acc, r) => acc + Number(r.monto_conciliado || 0), 0) }}",
   "textAlign": "LEFT",
   "textColor": "#ef4444",
   "topRow": 10,

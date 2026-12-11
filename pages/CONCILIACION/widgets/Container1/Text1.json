@@ -44,7 +44,7 @@
   "responsiveBehavior": "fill",
   "rightColumn": 64,
   "shouldTruncate": false,
-  "text": "{{ (Select_public_conciliacion1.data || []).length }}",
+  "text": "{{ (Table1.tableData || []).length }}",
   "textAlign": "LEFT",
   "textColor": "#ef4444",
   "topRow": 10,

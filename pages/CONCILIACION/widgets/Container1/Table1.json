@@ -49,7 +49,7 @@
     "creado_en",
     "EditActions1"
   ],
-  "columnUpdatedAt": 1797022040140,
+  "columnUpdatedAt": 1797022240535,
   "columnWidthMap": {
     "cliente": 138,
     "id": 74,
@@ -73,9 +73,6 @@
     },
     {
       "key": "boxShadow"
-    },
-    {
-      "key": "tableData"
     },
     {
       "key": "totalRecordsCount"
@@ -133,6 +130,9 @@
     },
     {
       "key": "primaryColumns.creado_en.computedValue"
+    },
+    {
+      "key": "tableData"
     }
   ],
   "dynamicPropertyPathList": [
@@ -167,6 +167,9 @@
     },
     {
       "key": "onRowSelected"
+    },
+    {
+      "key": "onPageSizeChange"
     }
   ],
   "enableClientSideSearch": false,
@@ -192,6 +195,7 @@
   "needsErrorInfo": false,
   "onAddNewRowSave": "{{Insert_public_conciliacion1.run(() => {\n            showAlert(\"Successfully created!\");\n            Select_public_conciliacion1.run()\n          }, () => {\n            showAlert(\"Unable to create!\");\n          })}}",
   "onPageChange": "{{\n            Select_public_conciliacion1.run();\n            Total_record_public_conciliacion1.run()\n          }}",
+  "onPageSizeChange": "{{Select_public_conciliacion1.run()}}",
   "onRowSelected": "{{\n  (() => {\n    storeValue('modoEdicion', true);\n    showModal('Modal1');\n  })()\n}}",
   "onSearchTextChanged": "{{\n            Select_public_conciliacion1.run();\n            Total_record_public_conciliacion1.run()\n          }}",
   "onSort": "{{\n            Select_public_conciliacion1.run();\n            Total_record_public_conciliacion1.run()\n          }}",
@@ -406,7 +410,7 @@
       "isDiscardVisible": true,
       "isEditable": false,
       "isSaveVisible": true,
-      "isVisible": true,
+      "isVisible": false,
       "label": "id",
       "notation": "standard",
       "originalId": "id",
@@ -697,7 +701,7 @@
   "searchKey": "",
   "serverSidePaginationEnabled": true,
   "showInlineEditingOptionDropdown": true,
-  "tableData": "{{Select_public_conciliacion1.data}}",
+  "tableData": "{{ Select1.selectedOptionValue ? Select_public_conciliacion1.data.filter(r => r.cliente === Select1.selectedOptionValue) : Select_public_conciliacion1.data }}",
   "textColor": "#22c55e",
   "textSize": "0.875rem",
   "topRow": 26,

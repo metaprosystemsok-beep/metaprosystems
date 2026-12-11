@@ -11,12 +11,21 @@
     },
     {
       "key": "borderRadius"
+    },
+    {
+      "key": "sourceData"
     }
   ],
   "dynamicHeight": "FIXED",
   "dynamicPropertyPathList": [
     {
       "key": "sourceData"
+    },
+    {
+      "key": "optionLabel"
+    },
+    {
+      "key": "optionValue"
     }
   ],
   "dynamicTriggerPathList": [],
@@ -41,8 +50,8 @@
   "mobileRightColumn": 47,
   "mobileTopRow": 18,
   "needsErrorInfo": false,
-  "optionLabel": "name",
-  "optionValue": "code",
+  "optionLabel": "label",
+  "optionValue": "value",
   "originalBottomRow": 25,
   "originalTopRow": 18,
   "parentColumnSpace": 16.546875,
@@ -53,7 +62,7 @@
   "responsiveBehavior": "fill",
   "rightColumn": 47,
   "serverSideFiltering": false,
-  "sourceData": "[\n  {\n    \"name\": \"Blue\",\n    \"code\": \"BLUE\"\n  },\n  {\n    \"name\": \"Green\",\n    \"code\": \"GREEN\"\n  },\n  {\n    \"name\": \"Red\",\n    \"code\": \"RED\"\n  }\n]",
+  "sourceData": "{{ (Select_public_conciliacion1.data || []).map(r => r.cliente).filter((v, i, a) => v && a.indexOf(v) === i).map(c => ({ label: c, value: c })) }}",
   "topRow": 18,
   "type": "SELECT_WIDGET",
   "version": 1,
