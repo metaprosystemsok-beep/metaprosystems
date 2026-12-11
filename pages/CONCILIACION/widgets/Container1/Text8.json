@@ -1,7 +1,8 @@
 {
   "animateLoading": true,
+  "backgroundColor": "#18181b",
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 10,
+  "bottomRow": 9,
   "dynamicBindingPathList": [
     {
       "key": "truncateButtonColor"
@@ -30,9 +31,11 @@
   "mobileRightColumn": 12,
   "mobileTopRow": 5,
   "needsErrorInfo": false,
+  "originalBottomRow": 10,
+  "originalTopRow": 6,
   "overflow": "NONE",
   "parentColumnSpace": 16.859375,
-  "parentId": "0",
+  "parentId": "pvd6e6mjt3",
   "parentRowSpace": 10,
   "renderMode": "CANVAS",
   "responsiveBehavior": "fill",
@@ -41,7 +44,7 @@
   "text": "total deuda",
   "textAlign": "LEFT",
   "textColor": "#ef4444",
-  "topRow": 6,
+  "topRow": 5,
   "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
   "type": "TEXT_WIDGET",
   "version": 1,

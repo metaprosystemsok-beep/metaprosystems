@@ -12,7 +12,16 @@
       "key": "borderRadius"
     }
   ],
-  "dynamicTriggerPathList": [],
+  "dynamicPropertyPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
   "isDefaultClickDisabled": true,
   "isDisabled": false,
   "isLoading": false,
@@ -25,6 +34,7 @@
   "mobileRightColumn": 63,
   "mobileTopRow": 18,
   "needsErrorInfo": false,
+  "onClick": "{{\n  (() => {\n    if (!String(Input2.text || '').trim() || !String(Input3.text || '').trim() || !String(Input6.text || '').trim()) {\n      showAlert('Completá número de factura, cliente e importe', 'warning');\n      return;\n    }\n\n    const onSuccess = () => {\n      Select_public_facturacion1.run();\n      closeModal('Modal1');\n      showAlert('Guardado correctamente', 'success');\n    };\n\n    const onError = (err) => {\n      showAlert('Error: ' + (err?.message || err), 'error');\n    };\n\n    const esEdicion = Boolean(appsmith.store.modoEdicion) && Boolean(Table1.selectedRow?.id);\n\n    if (esEdicion) {\n      return Update_public_facturacion1.run(onSuccess, onError);\n    }\n\n    return Insert_public_facturacion1.run(onSuccess, onError);\n  })()\n}}",
   "parentId": "e77k9b65nj",
   "placement": "CENTER",
   "recaptchaType": "V3",

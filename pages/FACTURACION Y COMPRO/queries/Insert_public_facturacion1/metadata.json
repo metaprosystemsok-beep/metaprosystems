@@ -5,7 +5,7 @@
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "INSERT INTO public.facturacion (\"id_referencia\",\"fecha\",\"numero_factura\",\"cliente\",\"importe\",\"estado\",\"origen\",\"creado_en\") VALUES ('{{(Table1.newRow || {}).id_referencia}}','{{(Table1.newRow || {}).fecha}}','{{(Table1.newRow || {}).numero_factura}}','{{(Table1.newRow || {}).cliente}}','{{(Table1.newRow || {}).importe}}','{{(Table1.newRow || {}).estado}}','{{(Table1.newRow || {}).origen}}','{{(Table1.newRow || {}).creado_en}}')",
+      "body": "INSERT INTO public.facturacion (\n  fecha,\n  numero_factura,\n  cliente,\n  origen,\n  estado,\n  importe\n)\nVALUES (\n  '{{ moment(DatePicker1.selectedDate || new Date()).format('YYYY-MM-DD') }}',\n  '{{ String(Input2.text || '').trim().replace(/'/g, \"''\") }}',\n  '{{ String(Input3.text || '').trim().replace(/'/g, \"''\") }}',\n  '{{ String(Input4.text || '').trim().replace(/'/g, \"''\") }}',\n  '{{ String(Input5.text || '').trim().replace(/'/g, \"''\") }}',\n  {{ Number(String(Input6.text || '').replace(/[^0-9.-]/g, '')) || 0 }}\n);",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [

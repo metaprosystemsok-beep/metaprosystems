@@ -1,1 +1,9 @@
-UPDATE public.facturacion SET "id_referencia"= '{{Table1.updatedRow.id_referencia}}', "fecha"= '{{Table1.updatedRow.fecha}}', "numero_factura"= '{{Table1.updatedRow.numero_factura}}', "cliente"= '{{Table1.updatedRow.cliente}}', "importe"= '{{Table1.updatedRow.importe}}', "estado"= '{{Table1.updatedRow.estado}}', "origen"= '{{Table1.updatedRow.origen}}', "creado_en"= '{{Table1.updatedRow.creado_en}}' WHERE "id"= {{Table1.updatedRow.id}};
+UPDATE public.facturacion
+SET
+  fecha = '{{ moment(DatePicker1.selectedDate || new Date()).format('YYYY-MM-DD') }}',
+  numero_factura = '{{ String(Input2.text || '').trim().replace(/'/g, "''") }}',
+  cliente = '{{ String(Input3.text || '').trim().replace(/'/g, "''") }}',
+  origen = '{{ String(Input4.text || '').trim().replace(/'/g, "''") }}',
+  estado = '{{ String(Input5.text || '').trim().replace(/'/g, "''") }}',
+  importe = {{ Number(String(Input6.text || '').replace(/[^0-9.-]/g, '')) || 0 }}
+WHERE id = {{ Number(Table1.selectedRow.id) }};

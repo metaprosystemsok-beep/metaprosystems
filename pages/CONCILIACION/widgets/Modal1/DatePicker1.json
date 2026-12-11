@@ -1,55 +1,65 @@
 {
   "accentColor": "{{appsmith.theme.colors.primaryColor}}",
   "animateLoading": true,
-  "autoFocus": false,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
   "bottomRow": 34,
   "boxShadow": "none",
-  "defaultText": "",
+  "closeOnSelection": true,
+  "dateFormat": "YYYY-MM-DD",
+  "datePickerType": "DATE_PICKER",
+  "defaultDate": "{{ appsmith.store.modoEdicion ? Table1.selectedRow.fecha_movimiento : moment().format('YYYY-MM-DD') }}",
   "dynamicBindingPathList": [
     {
       "key": "accentColor"
     },
     {
       "key": "borderRadius"
+    },
+    {
+      "key": "defaultDate"
     }
   ],
   "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "defaultDate"
+    }
+  ],
   "dynamicTriggerPathList": [],
-  "iconAlign": "left",
-  "inputType": "TEXT",
+  "firstDayOfWeek": 0,
   "isDisabled": false,
   "isLoading": false,
   "isRequired": false,
   "isVisible": true,
-  "key": "6zjorw2we3",
-  "label": "fecha de movimiento",
+  "key": "f1t6jtqpoh",
+  "label": "fecha",
   "labelAlignment": "left",
   "labelPosition": "Top",
-  "labelStyle": "",
   "labelTextColor": "#22c55e",
   "labelTextSize": "0.875rem",
   "labelWidth": 5,
   "leftColumn": 0,
+  "maxDate": "2121-12-31T18:29:00.000Z",
   "maxDynamicHeight": 9000,
+  "minDate": "1920-12-31T18:30:00.000Z",
   "minDynamicHeight": 4,
   "minWidth": 450,
   "mobileBottomRow": 34,
   "mobileLeftColumn": 0,
-  "mobileRightColumn": 20,
+  "mobileRightColumn": 18,
   "mobileTopRow": 27,
   "needsErrorInfo": false,
   "parentColumnSpace": 11.15625,
   "parentId": "fgqusl7vl7",
   "parentRowSpace": 10,
   "renderMode": "CANVAS",
-  "resetOnSubmit": true,
   "responsiveBehavior": "fill",
   "rightColumn": 20,
-  "showStepArrows": false,
+  "shortcuts": false,
+  "timePrecision": "minute",
   "topRow": 27,
-  "type": "INPUT_WIDGET_V2",
+  "type": "DATE_PICKER_WIDGET2",
   "version": 2,
-  "widgetId": "mrsib9ry3i",
-  "widgetName": "Input11"
+  "widgetId": "vwybrz4egq",
+  "widgetName": "DatePicker1"
 }

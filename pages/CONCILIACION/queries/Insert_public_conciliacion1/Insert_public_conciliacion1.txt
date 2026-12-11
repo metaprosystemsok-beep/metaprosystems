@@ -1,1 +1,26 @@
-INSERT INTO public.conciliacion ("id_referencia","numero_factura","cliente","tipo_movimiento","monto_facturado","monto_conciliado","saldo_pendiente","estado_conciliacion","medio_pago","fecha_movimiento","notas","creado_en") VALUES ('{{(Table1.newRow || {}).id_referencia}}','{{(Table1.newRow || {}).numero_factura}}','{{(Table1.newRow || {}).cliente}}','{{(Table1.newRow || {}).tipo_movimiento}}','{{(Table1.newRow || {}).monto_facturado}}','{{(Table1.newRow || {}).monto_conciliado}}','{{(Table1.newRow || {}).saldo_pendiente}}','{{(Table1.newRow || {}).estado_conciliacion}}','{{(Table1.newRow || {}).medio_pago}}','{{(Table1.newRow || {}).fecha_movimiento}}','{{(Table1.newRow || {}).notas}}','{{(Table1.newRow || {}).creado_en}}')
+INSERT INTO public.conciliacion (
+  id_referencia,
+  numero_factura,
+  cliente,
+  tipo_movimiento,
+  monto_facturado,
+  monto_conciliado,
+  saldo_pendiente,
+  estado_conciliacion,
+  medio_pago,
+  fecha_movimiento,
+  notas
+)
+VALUES (
+  '{{ Input1.text || "" }}',
+  '{{ Input2.text || "" }}',
+  '{{ Input3.text || "" }}',
+  '{{ Input4.text || "pago" }}',
+  {{ Number(Input5.text) || 0 }},
+  {{ Number(Input6.text) || 0 }},
+  {{ Number(Input9.text) || 0 }},
+  '{{ Input8.text || "pendiente" }}',
+  '{{ Input7.text || "" }}',
+  '{{ moment(DatePicker1.selectedDate || new Date()).format("YYYY-MM-DD") }}',
+  '{{ Input10.text || "" }}'
+);

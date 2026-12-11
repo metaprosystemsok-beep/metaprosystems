@@ -1,7 +1,8 @@
 {
   "animateLoading": true,
+  "backgroundColor": "#18181b",
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 18,
+  "bottomRow": 17,
   "dynamicBindingPathList": [
     {
       "key": "truncateButtonColor"
@@ -11,6 +12,9 @@
     },
     {
       "key": "borderRadius"
+    },
+    {
+      "key": "text"
     }
   ],
   "dynamicHeight": "AUTO_HEIGHT",
@@ -21,32 +25,32 @@
   "isLoading": false,
   "isVisible": true,
   "key": "auf12h35h8",
-  "leftColumn": 0,
+  "leftColumn": 32,
   "maxDynamicHeight": 9000,
   "minDynamicHeight": 4,
   "minWidth": 450,
-  "mobileBottomRow": 15,
-  "mobileLeftColumn": 0,
-  "mobileRightColumn": 16,
-  "mobileTopRow": 11,
+  "mobileBottomRow": 14,
+  "mobileLeftColumn": 30,
+  "mobileRightColumn": 46,
+  "mobileTopRow": 10,
   "needsErrorInfo": false,
-  "originalBottomRow": 18,
-  "originalTopRow": 11,
+  "originalBottomRow": 17,
+  "originalTopRow": 10,
   "overflow": "NONE",
   "parentColumnSpace": 16.859375,
-  "parentId": "0",
+  "parentId": "pvd6e6mjt3",
   "parentRowSpace": 10,
   "renderMode": "CANVAS",
   "responsiveBehavior": "fill",
-  "rightColumn": 16,
+  "rightColumn": 48,
   "shouldTruncate": false,
-  "text": "0",
+  "text": "{{ (Select_public_conciliacion1.data || []).reduce((acc, r) => acc + (Number(r.saldo_pendiente) || 0), 0) }}",
   "textAlign": "LEFT",
   "textColor": "#ef4444",
-  "topRow": 11,
+  "topRow": 10,
   "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
   "type": "TEXT_WIDGET",
   "version": 1,
-  "widgetId": "ellrq5mptz",
-  "widgetName": "Text4"
+  "widgetId": "wfdd9p4t3u",
+  "widgetName": "Text2"
 }

@@ -5,13 +5,16 @@
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
   "bottomRow": 26,
   "boxShadow": "none",
-  "defaultText": "",
+  "defaultText": "{{ appsmith.store.modoEdicion ? String(Table1.selectedRow.saldo_pendiente ?? '') : '' }}",
   "dynamicBindingPathList": [
     {
       "key": "accentColor"
     },
     {
       "key": "borderRadius"
+    },
+    {
+      "key": "defaultText"
     }
   ],
   "dynamicHeight": "FIXED",
@@ -23,7 +26,7 @@
   "isRequired": false,
   "isVisible": true,
   "key": "6zjorw2we3",
-  "label": "saldo pendientee",
+  "label": "saldo pendiente",
   "labelAlignment": "left",
   "labelPosition": "Top",
   "labelStyle": "",

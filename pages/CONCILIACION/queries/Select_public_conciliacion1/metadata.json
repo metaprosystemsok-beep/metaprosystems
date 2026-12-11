@@ -5,7 +5,7 @@
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "SELECT\n  *\nFROM\n  public.conciliacion\nWHERE\n  \"cliente\" ilike '%{{Table1.searchText}}%'\nORDER BY\n  \"{{Table1.sortOrder.column || 'id'}}\" {{Table1.sortOrder.order !== \"desc\" ? \"\" : \"DESC\"}}\nLIMIT\n  {{Table1.pageSize}}\nOFFSET\n  {{Table1.pageOffset}}",
+      "body": "SELECT *\nFROM public.conciliacion\nWHERE cliente ILIKE '%{{ Table1.searchText || '' }}%'\nORDER BY \"{{ Table1.sortOrder.column || 'id' }}\" {{ Table1.sortOrder.order === \"desc\" ? \"DESC\" : \"ASC\" }}\nLIMIT {{ Table1.pageSize }}\nOFFSET {{ Table1.pageOffset }};",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [

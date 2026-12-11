@@ -1,7 +1,7 @@
 {
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 23,
+  "bottomRow": 5,
   "boxShadow": "none",
   "buttonColor": "#22c55e",
   "buttonVariant": "PRIMARY",
@@ -11,34 +11,44 @@
       "key": "borderRadius"
     }
   ],
-  "dynamicTriggerPathList": [],
+  "dynamicPropertyPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
   "isDefaultClickDisabled": true,
   "isDisabled": false,
   "isLoading": false,
   "isVisible": true,
   "key": "vj0x3vcehi",
-  "leftColumn": 1,
+  "leftColumn": 0,
   "minWidth": 120,
-  "mobileBottomRow": 23,
+  "mobileBottomRow": 5,
   "mobileLeftColumn": 1,
   "mobileRightColumn": 17,
-  "mobileTopRow": 19,
+  "mobileTopRow": 1,
   "needsErrorInfo": false,
-  "originalBottomRow": 23,
-  "originalTopRow": 19,
+  "onClick": "{{\n  (() => {\n    storeValue('modoEdicion', false);\n    resetWidget('DatePicker1', true);\n    resetWidget('Input2', true);\n    resetWidget('Input3', true);\n    resetWidget('Input4', true);\n    resetWidget('Input5', true);\n    resetWidget('Input6', true);\n    showModal('Modal1');\n  })()\n}}",
+  "originalBottomRow": 59,
+  "originalTopRow": 54,
   "parentColumnSpace": 16.859375,
-  "parentId": "0",
+  "parentId": "poivikmy4v",
   "parentRowSpace": 10,
   "placement": "CENTER",
   "recaptchaType": "V3",
   "renderMode": "CANVAS",
   "resetFormOnClick": false,
   "responsiveBehavior": "hug",
-  "rightColumn": 17,
+  "rightColumn": 16,
   "text": "Nuevo",
-  "topRow": 19,
+  "topRow": 0,
   "type": "BUTTON_WIDGET",
   "version": 1,
-  "widgetId": "uznbv5hgrn",
-  "widgetName": "Button10"
+  "widgetId": "f3zq7xb6ro",
+  "widgetName": "Button4"
 }

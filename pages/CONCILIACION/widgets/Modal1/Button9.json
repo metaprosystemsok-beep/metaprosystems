@@ -11,7 +11,16 @@
       "key": "borderRadius"
     }
   ],
-  "dynamicTriggerPathList": [],
+  "dynamicPropertyPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
   "isDefaultClickDisabled": true,
   "isDisabled": false,
   "isLoading": false,
@@ -24,6 +33,7 @@
   "mobileRightColumn": 20,
   "mobileTopRow": 26,
   "needsErrorInfo": false,
+  "onClick": "{{\n  (() => {\n    if (!Table1.selectedRow?.id) {\n      showAlert('Seleccioná una fila primero', 'warning');\n      return;\n    }\n    modal_borrar.run(\n      () => {\n        Select_public_conciliacion1.run();\n        closeModal('Modal1');\n        showAlert('Registro borrado', 'warning');\n      },\n      (err) => {\n        showAlert('Error al borrar: ' + (err?.message || err), 'error');\n      }\n    );\n  })()\n}}",
   "originalBottomRow": 31,
   "originalTopRow": 27,
   "parentColumnSpace": 8.5625,

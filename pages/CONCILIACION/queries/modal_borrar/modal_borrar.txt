@@ -1,0 +1,2 @@
+DELETE FROM public.conciliacion
+WHERE id = {{ Number(Table1.selectedRow?.id) }};

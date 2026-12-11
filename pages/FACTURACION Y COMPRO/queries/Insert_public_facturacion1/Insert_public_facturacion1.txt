@@ -1,1 +1,16 @@
-INSERT INTO public.facturacion ("id_referencia","fecha","numero_factura","cliente","importe","estado","origen","creado_en") VALUES ('{{(Table1.newRow || {}).id_referencia}}','{{(Table1.newRow || {}).fecha}}','{{(Table1.newRow || {}).numero_factura}}','{{(Table1.newRow || {}).cliente}}','{{(Table1.newRow || {}).importe}}','{{(Table1.newRow || {}).estado}}','{{(Table1.newRow || {}).origen}}','{{(Table1.newRow || {}).creado_en}}')
+INSERT INTO public.facturacion (
+  fecha,
+  numero_factura,
+  cliente,
+  origen,
+  estado,
+  importe
+)
+VALUES (
+  '{{ moment(DatePicker1.selectedDate || new Date()).format('YYYY-MM-DD') }}',
+  '{{ String(Input2.text || '').trim().replace(/'/g, "''") }}',
+  '{{ String(Input3.text || '').trim().replace(/'/g, "''") }}',
+  '{{ String(Input4.text || '').trim().replace(/'/g, "''") }}',
+  '{{ String(Input5.text || '').trim().replace(/'/g, "''") }}',
+  {{ Number(String(Input6.text || '').replace(/[^0-9.-]/g, '')) || 0 }}
+);

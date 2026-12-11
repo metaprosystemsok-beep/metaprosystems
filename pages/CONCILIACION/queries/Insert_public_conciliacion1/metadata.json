@@ -5,7 +5,7 @@
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "INSERT INTO public.conciliacion (\"id_referencia\",\"numero_factura\",\"cliente\",\"tipo_movimiento\",\"monto_facturado\",\"monto_conciliado\",\"saldo_pendiente\",\"estado_conciliacion\",\"medio_pago\",\"fecha_movimiento\",\"notas\",\"creado_en\") VALUES ('{{(Table1.newRow || {}).id_referencia}}','{{(Table1.newRow || {}).numero_factura}}','{{(Table1.newRow || {}).cliente}}','{{(Table1.newRow || {}).tipo_movimiento}}','{{(Table1.newRow || {}).monto_facturado}}','{{(Table1.newRow || {}).monto_conciliado}}','{{(Table1.newRow || {}).saldo_pendiente}}','{{(Table1.newRow || {}).estado_conciliacion}}','{{(Table1.newRow || {}).medio_pago}}','{{(Table1.newRow || {}).fecha_movimiento}}','{{(Table1.newRow || {}).notas}}','{{(Table1.newRow || {}).creado_en}}')",
+      "body": "INSERT INTO public.conciliacion (\n  id_referencia,\n  numero_factura,\n  cliente,\n  tipo_movimiento,\n  monto_facturado,\n  monto_conciliado,\n  saldo_pendiente,\n  estado_conciliacion,\n  medio_pago,\n  fecha_movimiento,\n  notas\n)\nVALUES (\n  '{{ Input1.text || \"\" }}',\n  '{{ Input2.text || \"\" }}',\n  '{{ Input3.text || \"\" }}',\n  '{{ Input4.text || \"pago\" }}',\n  {{ Number(Input5.text) || 0 }},\n  {{ Number(Input6.text) || 0 }},\n  {{ Number(Input9.text) || 0 }},\n  '{{ Input8.text || \"pendiente\" }}',\n  '{{ Input7.text || \"\" }}',\n  '{{ moment(DatePicker1.selectedDate || new Date()).format(\"YYYY-MM-DD\") }}',\n  '{{ Input10.text || \"\" }}'\n);",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [

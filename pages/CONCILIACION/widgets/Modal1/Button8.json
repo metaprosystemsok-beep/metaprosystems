@@ -12,7 +12,16 @@
       "key": "borderRadius"
     }
   ],
-  "dynamicTriggerPathList": [],
+  "dynamicPropertyPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
   "isDefaultClickDisabled": true,
   "isDisabled": false,
   "isLoading": false,
@@ -25,6 +34,7 @@
   "mobileRightColumn": 63,
   "mobileTopRow": 18,
   "needsErrorInfo": false,
+  "onClick": "{{\n  (() => {\n    if (!String(Input3.text || '').trim()) {\n      showAlert('Completá cliente', 'warning');\n      return;\n    }\n    const onSuccess = () => {\n      Select_public_conciliacion1.run();\n      closeModal('Modal1');\n      showAlert('Guardado correctamente', 'success');\n    };\n    const onError = (err) => {\n      showAlert('Error: ' + (err?.message || err), 'error');\n    };\n    const esEdicion = Boolean(appsmith.store.modoEdicion) && Boolean(Table1.selectedRow?.id);\n    if (esEdicion) {\n      return Update_public_conciliacion1.run(onSuccess, onError);\n    }\n    return Insert_public_conciliacion1.run(onSuccess, onError);\n  })()\n}}",
   "parentId": "fgqusl7vl7",
   "placement": "CENTER",
   "recaptchaType": "V3",

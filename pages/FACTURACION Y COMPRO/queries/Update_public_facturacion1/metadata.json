@@ -5,7 +5,7 @@
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "UPDATE public.facturacion SET \"id_referencia\"= '{{Table1.updatedRow.id_referencia}}', \"fecha\"= '{{Table1.updatedRow.fecha}}', \"numero_factura\"= '{{Table1.updatedRow.numero_factura}}', \"cliente\"= '{{Table1.updatedRow.cliente}}', \"importe\"= '{{Table1.updatedRow.importe}}', \"estado\"= '{{Table1.updatedRow.estado}}', \"origen\"= '{{Table1.updatedRow.origen}}', \"creado_en\"= '{{Table1.updatedRow.creado_en}}' WHERE \"id\"= {{Table1.updatedRow.id}};",
+      "body": "UPDATE public.facturacion\nSET\n  fecha = '{{ moment(DatePicker1.selectedDate || new Date()).format('YYYY-MM-DD') }}',\n  numero_factura = '{{ String(Input2.text || '').trim().replace(/'/g, \"''\") }}',\n  cliente = '{{ String(Input3.text || '').trim().replace(/'/g, \"''\") }}',\n  origen = '{{ String(Input4.text || '').trim().replace(/'/g, \"''\") }}',\n  estado = '{{ String(Input5.text || '').trim().replace(/'/g, \"''\") }}',\n  importe = {{ Number(String(Input6.text || '').replace(/[^0-9.-]/g, '')) || 0 }}\nWHERE id = {{ Number(Table1.selectedRow.id) }};",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [

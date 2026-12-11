@@ -1,0 +1,2 @@
+DELETE FROM public.facturacion
+WHERE id = {{ Number(Table1.selectedRow?.id) }};

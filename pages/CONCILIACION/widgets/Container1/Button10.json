@@ -1,7 +1,7 @@
 {
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 4,
+  "bottomRow": 22,
   "boxShadow": "none",
   "buttonColor": "#22c55e",
   "buttonVariant": "PRIMARY",
@@ -11,7 +11,16 @@
       "key": "borderRadius"
     }
   ],
-  "dynamicTriggerPathList": [],
+  "dynamicPropertyPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
   "isDefaultClickDisabled": true,
   "isDisabled": false,
   "isLoading": false,
@@ -19,24 +28,27 @@
   "key": "vj0x3vcehi",
   "leftColumn": 0,
   "minWidth": 120,
-  "mobileBottomRow": 14,
-  "mobileLeftColumn": 3,
-  "mobileRightColumn": 19,
-  "mobileTopRow": 10,
+  "mobileBottomRow": 23,
+  "mobileLeftColumn": 1,
+  "mobileRightColumn": 17,
+  "mobileTopRow": 19,
   "needsErrorInfo": false,
+  "onClick": "{{\n  (() => {\n    storeValue('modoEdicion', false);\n    resetWidget('DatePicker1', true);\n    for (let i = 1; i <= 10; i++) {\n      resetWidget('Input' + i, true);\n    }\n    showModal('Modal1');\n  })()\n}}",
+  "originalBottomRow": 22,
+  "originalTopRow": 18,
   "parentColumnSpace": 16.859375,
-  "parentId": "0",
+  "parentId": "pvd6e6mjt3",
   "parentRowSpace": 10,
   "placement": "CENTER",
   "recaptchaType": "V3",
   "renderMode": "CANVAS",
   "resetFormOnClick": false,
   "responsiveBehavior": "hug",
-  "rightColumn": 10,
-  "text": "Pagos vs Deuda",
-  "topRow": 0,
+  "rightColumn": 16,
+  "text": "Nuevo",
+  "topRow": 18,
   "type": "BUTTON_WIDGET",
   "version": 1,
-  "widgetId": "omnj63gvk4",
-  "widgetName": "Button6"
+  "widgetId": "uznbv5hgrn",
+  "widgetName": "Button10"
 }

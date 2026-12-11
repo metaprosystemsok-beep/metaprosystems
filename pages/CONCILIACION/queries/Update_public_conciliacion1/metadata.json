@@ -5,7 +5,7 @@
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "UPDATE public.conciliacion SET \"id_referencia\"= '{{Table1.updatedRow.id_referencia}}', \"numero_factura\"= '{{Table1.updatedRow.numero_factura}}', \"cliente\"= '{{Table1.updatedRow.cliente}}', \"tipo_movimiento\"= '{{Table1.updatedRow.tipo_movimiento}}', \"monto_facturado\"= '{{Table1.updatedRow.monto_facturado}}', \"monto_conciliado\"= '{{Table1.updatedRow.monto_conciliado}}', \"saldo_pendiente\"= '{{Table1.updatedRow.saldo_pendiente}}', \"estado_conciliacion\"= '{{Table1.updatedRow.estado_conciliacion}}', \"medio_pago\"= '{{Table1.updatedRow.medio_pago}}', \"fecha_movimiento\"= '{{Table1.updatedRow.fecha_movimiento}}', \"notas\"= '{{Table1.updatedRow.notas}}', \"creado_en\"= '{{Table1.updatedRow.creado_en}}' WHERE \"id\"= {{Table1.updatedRow.id}};",
+      "body": "UPDATE public.conciliacion\nSET\n  id_referencia = '{{ Input1.text || \"\" }}',\n  numero_factura = '{{ Input2.text || \"\" }}',\n  cliente = '{{ Input3.text || \"\" }}',\n  tipo_movimiento = '{{ Input4.text || \"pago\" }}',\n  monto_facturado = {{ Number(Input5.text) || 0 }},\n  monto_conciliado = {{ Number(Input6.text) || 0 }},\n  saldo_pendiente = {{ Number(Input9.text) || 0 }},\n  estado_conciliacion = '{{ Input8.text || \"pendiente\" }}',\n  medio_pago = '{{ Input7.text || \"\" }}',\n  fecha_movimiento = '{{ moment(DatePicker1.selectedDate || new Date()).format(\"YYYY-MM-DD\") }}',\n  notas = '{{ Input10.text || \"\" }}'\nWHERE id = {{ Number(Table1.selectedRow.id) }};",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [
