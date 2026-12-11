@@ -2,12 +2,9 @@
   "accentColor": "{{appsmith.theme.colors.primaryColor}}",
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 8,
+  "bottomRow": 26,
   "boxShadow": "none",
-  "closeOnSelection": true,
-  "dateFormat": "YYYY-MM-DD",
-  "datePickerType": "DATE_PICKER",
-  "defaultDate": "{{ appsmith.store.modoGasto === \"editar\" ? Tabla_gastos.selectedRow.fecha : \"\" }}",
+  "defaultOptionValue": "",
   "dynamicBindingPathList": [
     {
       "key": "accentColor"
@@ -16,50 +13,51 @@
       "key": "borderRadius"
     },
     {
-      "key": "defaultDate"
+      "key": "sourceData"
     }
   ],
   "dynamicHeight": "FIXED",
   "dynamicPropertyPathList": [
     {
-      "key": "defaultDate"
+      "key": "sourceData"
     }
   ],
   "dynamicTriggerPathList": [],
-  "firstDayOfWeek": 0,
   "isDisabled": false,
+  "isFilterable": true,
   "isLoading": false,
   "isRequired": false,
   "isVisible": true,
-  "key": "tier7fa7d5",
-  "label": "Fecha",
+  "key": "1dtg0d09oz",
   "labelAlignment": "left",
   "labelPosition": "Top",
+  "labelText": "sector",
   "labelTextColor": "#22c55e",
   "labelTextSize": "0.875rem",
   "labelWidth": 5,
-  "leftColumn": 0,
-  "maxDate": "2121-12-31T18:29:00.000Z",
+  "leftColumn": 39,
   "maxDynamicHeight": 9000,
-  "minDate": "1920-12-31T18:30:00.000Z",
   "minDynamicHeight": 4,
   "minWidth": 450,
-  "mobileBottomRow": 13,
-  "mobileLeftColumn": 1,
-  "mobileRightColumn": 21,
-  "mobileTopRow": 6,
+  "mobileBottomRow": 26,
+  "mobileLeftColumn": 42,
+  "mobileRightColumn": 62,
+  "mobileTopRow": 19,
   "needsErrorInfo": false,
-  "parentColumnSpace": 8.875,
+  "optionLabel": "label",
+  "optionValue": "value",
+  "parentColumnSpace": 8.84375,
   "parentId": "33nmxzdsmf",
   "parentRowSpace": 10,
+  "placeholderText": "Select option",
   "renderMode": "CANVAS",
   "responsiveBehavior": "fill",
-  "rightColumn": 14,
-  "shortcuts": false,
-  "timePrecision": "minute",
-  "topRow": 0,
-  "type": "DATE_PICKER_WIDGET2",
-  "version": 2,
-  "widgetId": "u9kvxqfuhe",
-  "widgetName": "DatePicker5"
+  "rightColumn": 62,
+  "serverSideFiltering": false,
+  "sourceData": "{{\n  Array.from(\n    new Set(\n      (Select_public_gastos1.data || [])\n        .map(r => (r.sector || \"\").trim())\n        .filter(Boolean)\n    )\n  )\n  .sort((a, b) => a.localeCompare(b))\n  .map(v => ({ label: v, value: v }))\n}}",
+  "topRow": 19,
+  "type": "SELECT_WIDGET",
+  "version": 1,
+  "widgetId": "m8fbxtxeea",
+  "widgetName": "Select3"
 }

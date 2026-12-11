@@ -1,11 +1,10 @@
 {
   "accentColor": "{{appsmith.theme.colors.primaryColor}}",
   "animateLoading": true,
-  "autoFocus": false,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 25,
+  "bottomRow": 26,
   "boxShadow": "none",
-  "defaultText": "{{ appsmith.store.modoGasto === \"editar\" ? (Tabla_gastos.selectedRow?.importe ?? \"\") : \"\" }}",
+  "defaultOptionValue": "",
   "dynamicBindingPathList": [
     {
       "key": "accentColor"
@@ -14,22 +13,25 @@
       "key": "borderRadius"
     },
     {
-      "key": "defaultText"
+      "key": "sourceData"
     }
   ],
   "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "sourceData"
+    }
+  ],
   "dynamicTriggerPathList": [],
-  "iconAlign": "left",
-  "inputType": "TEXT",
   "isDisabled": false,
+  "isFilterable": true,
   "isLoading": false,
   "isRequired": false,
   "isVisible": true,
-  "key": "qsexxafgvh",
-  "label": "importe",
+  "key": "1dtg0d09oz",
   "labelAlignment": "left",
   "labelPosition": "Top",
-  "labelStyle": "",
+  "labelText": "detalle",
   "labelTextColor": "#22c55e",
   "labelTextSize": "0.875rem",
   "labelWidth": 5,
@@ -37,22 +39,25 @@
   "maxDynamicHeight": 9000,
   "minDynamicHeight": 4,
   "minWidth": 450,
-  "mobileBottomRow": 25,
+  "mobileBottomRow": 26,
   "mobileLeftColumn": 1,
   "mobileRightColumn": 21,
-  "mobileTopRow": 18,
+  "mobileTopRow": 19,
   "needsErrorInfo": false,
-  "parentColumnSpace": 8.875,
+  "optionLabel": "label",
+  "optionValue": "value",
+  "parentColumnSpace": 8.84375,
   "parentId": "33nmxzdsmf",
   "parentRowSpace": 10,
+  "placeholderText": "Select option",
   "renderMode": "CANVAS",
-  "resetOnSubmit": true,
   "responsiveBehavior": "fill",
-  "rightColumn": 21,
-  "showStepArrows": false,
-  "topRow": 18,
-  "type": "INPUT_WIDGET_V2",
-  "version": 2,
-  "widgetId": "ah2rmsb6yy",
-  "widgetName": "Input4"
+  "rightColumn": 37,
+  "serverSideFiltering": false,
+  "sourceData": "{{\n  Array.from(\n    new Set(\n      (Select_public_gastos1.data || [])\n        .map(r => (r.detalle || \"\").trim())\n        .filter(Boolean)\n    )\n  )\n  .sort((a, b) => a.localeCompare(b))\n  .map(v => ({ label: v, value: v }))\n}}",
+  "topRow": 19,
+  "type": "SELECT_WIDGET",
+  "version": 1,
+  "widgetId": "uc7py1itgt",
+  "widgetName": "Select4"
 }

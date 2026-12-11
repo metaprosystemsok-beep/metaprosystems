@@ -8,11 +8,14 @@ INSERT INTO public.gastos (
   fecha_pago
 )
 VALUES (
-  {{ DatePicker5.formattedDate ? "'" + DatePicker5.formattedDate + "'" : 'NULL' }}::date,
+  COALESCE(
+    {{ DatePicker8.formattedDate ? "'" + DatePicker8.formattedDate + "'" : 'NULL' }}::date,
+    CURRENT_DATE
+  ),
   {{ (Input1.text || '').trim() ? "'" + (Input1.text || '').trim().split("'").join("''") + "'" : 'NULL' }},
   {{ (Input3.text || '').trim() ? "'" + (Input3.text || '').trim().split("'").join("''") + "'" : 'NULL' }},
   {{ Number(String(Input2.text || '').replace(/[^0-9.-]/g, '')) || 0 }},
   {{ (Input5.text || '').trim() ? "'" + (Input5.text || '').trim().split("'").join("''") + "'" : 'NULL' }},
-  {{ Number(String(Input4.text || '').replace(/[^0-9.-]/g, '')) || 0 }},
+  0,
   {{ DatePicker8.formattedDate ? "'" + DatePicker8.formattedDate + "'" : 'NULL' }}::date
 );
