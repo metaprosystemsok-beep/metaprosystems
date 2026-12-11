@@ -147,6 +147,9 @@
     },
     {
       "key": "onRowSelected"
+    },
+    {
+      "key": "onPageSizeChange"
     }
   ],
   "enableClientSideSearch": false,
@@ -172,6 +175,7 @@
   "needsErrorInfo": false,
   "onAddNewRowSave": "{{Insert_public_facturacion1.run(() => {\n            showAlert(\"Successfully created!\");\n            Select_public_facturacion1.run()\n          }, () => {\n            showAlert(\"Unable to create!\");\n          })}}",
   "onPageChange": "{{\n            Select_public_facturacion1.run();\n            Total_record_public_facturacion1.run()\n          }}",
+  "onPageSizeChange": "{{Select_public_facturacion1.run();}}",
   "onRowSelected": "{{\n  (() => {\n    storeValue('modoEdicion', true);\n    showModal('Modal1');\n  })()\n}}",
   "onSearchTextChanged": "{{\n            Select_public_facturacion1.run();\n            Total_record_public_facturacion1.run()\n          }}",
   "onSort": "{{\n            Select_public_facturacion1.run();\n            Total_record_public_facturacion1.run()\n          }}",

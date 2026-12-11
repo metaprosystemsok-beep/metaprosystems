@@ -37,18 +37,19 @@
     "fecha",
     "fecha_pago",
     "numero_orden",
+    "sector",
     "detalle",
     "importe",
     "pagos",
     "EditActions1"
   ],
-  "columnUpdatedAt": 1797009942040,
+  "columnUpdatedAt": 1797014465313,
   "columnWidthMap": {
     "detalle": 111,
     "fecha": 110,
     "fecha_pago": 132,
     "importe": 115,
-    "numero_orden": 140,
+    "numero_orden": 138,
     "pagos": 120
   },
   "customIsLoading": false,
@@ -101,6 +102,9 @@
     },
     {
       "key": "primaryColumns.fecha_pago.computedValue"
+    },
+    {
+      "key": "primaryColumns.sector.computedValue"
     }
   ],
   "dynamicPropertyPathList": [
@@ -129,6 +133,9 @@
     },
     {
       "key": "primaryColumns.EditActions1.onSave"
+    },
+    {
+      "key": "onPageSizeChange"
     }
   ],
   "enableClientSideSearch": false,
@@ -154,10 +161,11 @@
   "needsErrorInfo": false,
   "onAddNewRowSave": "",
   "onPageChange": "{{\n            Select_public_tabla_detalles1.run();\n            Total_record_public_tabla_detalles1.run()\n          }}",
+  "onPageSizeChange": "{{Select_public_tabla_detalles1.run()}}",
   "onSearchTextChanged": "{{\n            Select_public_tabla_detalles1.run();\n            Total_record_public_tabla_detalles1.run()\n          }}",
   "onSort": "{{\n            Select_public_tabla_detalles1.run();\n            Total_record_public_tabla_detalles1.run()\n          }}",
-  "originalBottomRow": 110,
-  "originalTopRow": 32,
+  "originalBottomRow": 113,
+  "originalTopRow": 31,
   "parentColumnSpace": 16.546875,
   "parentId": "agxp4sn202",
   "parentRowSpace": 10,
@@ -405,6 +413,40 @@
       "label": "pagos",
       "notation": "standard",
       "originalId": "pagos",
+      "sticky": "",
+      "textColor": "#ef4444",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "sector": {
+      "alias": "sector",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "#18181b",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = Tabla_detalle.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"sector\"])) : sector })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "sector",
+      "index": 6,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "sector",
+      "notation": "standard",
+      "originalId": "sector",
       "sticky": "",
       "textColor": "#ef4444",
       "textSize": "0.875rem",

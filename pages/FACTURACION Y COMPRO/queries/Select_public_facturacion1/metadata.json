@@ -5,7 +5,7 @@
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "SELECT\n  id,\n  TO_CHAR(fecha::date, 'YYYY-MM-DD') AS fecha,\n  numero_factura,\n  cliente,\n  origen,\n  estado,\n  importe\nFROM public.facturacion\nORDER BY id DESC;",
+      "body": "SELECT\n  id,\n  TO_CHAR(fecha::date, 'YYYY-MM-DD') AS fecha,\n  numero_factura,\n  cliente,\n  origen,\n  estado,\n  importe\nFROM public.facturacion\nORDER BY id DESC\nLIMIT {{ Table1.pageSize }}\nOFFSET {{ (Table1.pageNo - 1) * Table1.pageSize }};",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [
@@ -22,7 +22,11 @@
       "name": "metaprosystems",
       "pluginId": "postgres-plugin"
     },
-    "dynamicBindingPathList": [],
+    "dynamicBindingPathList": [
+      {
+        "key": "body"
+      }
+    ],
     "name": "Select_public_facturacion1",
     "pageId": "FACTURACION Y COMPRO",
     "runBehaviour": "AUTOMATIC",

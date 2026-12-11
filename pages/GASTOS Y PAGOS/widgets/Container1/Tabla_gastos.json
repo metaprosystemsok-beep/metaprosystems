@@ -126,6 +126,9 @@
     },
     {
       "key": "onRowSelected"
+    },
+    {
+      "key": "onPageSizeChange"
     }
   ],
   "enableClientSideSearch": false,
@@ -153,11 +156,12 @@
   "needsErrorInfo": false,
   "onAddNewRowSave": "",
   "onPageChange": "{{\n            Select_public_gastos1.run();\n            Total_record_public_gastos1.run()\n          }}",
+  "onPageSizeChange": "{{Select_public_gastos1.run()}}",
   "onRowSelected": "{{\n  storeValue(\"modoGasto\", \"editar\");\n  showModal(\"Modal1\");\n}}",
   "onSearchTextChanged": "{{\n            Select_public_gastos1.run();\n            Total_record_public_gastos1.run()\n          }}",
   "onSort": "{{\n            Select_public_gastos1.run();\n            Total_record_public_gastos1.run()\n          }}",
   "originalBottomRow": 113,
-  "originalTopRow": 34,
+  "originalTopRow": 31,
   "parentColumnSpace": 16.859375,
   "parentId": "agxp4sn202",
   "parentRowSpace": 10,

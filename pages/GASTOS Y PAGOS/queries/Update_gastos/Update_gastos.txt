@@ -4,8 +4,8 @@ SET
     {{ DatePicker8.formattedDate ? "'" + DatePicker8.formattedDate + "'" : 'NULL' }}::date,
     CURRENT_DATE
   ),
-  sector = {{ (Input1.text || '').trim() ? "'" + (Input1.text || '').trim().split("'").join("''") + "'" : 'NULL' }},
-  detalle = {{ (Input3.text || '').trim() ? "'" + (Input3.text || '').trim().split("'").join("''") + "'" : 'NULL' }},
+  sector = {{ (() => { const v = ((Input1.text || '').trim() || String(Select3.selectedOptionValue || '').trim()); return v ? "'" + v.split("'").join("''") + "'" : 'NULL'; })() }},
+  detalle = {{ (() => { const v = ((Input3.text || '').trim() || String(Select4.selectedOptionValue || '').trim()); return v ? "'" + v.split("'").join("''") + "'" : 'NULL'; })() }},
   pagos = {{ Number(String(Input2.text || '').replace(/[^0-9.-]/g, '')) || 0 }},
   numero_orden = {{ (Input5.text || '').trim() ? "'" + (Input5.text || '').trim().split("'").join("''") + "'" : 'NULL' }},
   importe = 0,

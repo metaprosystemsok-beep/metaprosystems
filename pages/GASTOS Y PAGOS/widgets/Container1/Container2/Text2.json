@@ -43,7 +43,7 @@
   "responsiveBehavior": "fill",
   "rightColumn": 63,
   "shouldTruncate": false,
-  "text": "{{ balance_mensual.data?.[0]?.resultado ?? 0 }}",
+  "text": "{{ Number(balance_mensual.data?.[0]?.resultado ?? 0).toLocaleString(\"es-AR\") }}",
   "textAlign": "LEFT",
   "textColor": "#eab308",
   "topRow": 0,

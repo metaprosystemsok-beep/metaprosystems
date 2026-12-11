@@ -31,6 +31,8 @@
   "mobileRightColumn": 13,
   "mobileTopRow": 1,
   "needsErrorInfo": false,
+  "originalBottomRow": 4,
+  "originalTopRow": 0,
   "overflow": "NONE",
   "parentColumnSpace": 16.859375,
   "parentId": "pvd6e6mjt3",

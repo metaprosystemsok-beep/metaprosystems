@@ -7,4 +7,6 @@ SELECT
   estado,
   importe
 FROM public.facturacion
-ORDER BY id DESC;
+ORDER BY id DESC
+LIMIT {{ Table1.pageSize }}
+OFFSET {{ (Table1.pageNo - 1) * Table1.pageSize }};
