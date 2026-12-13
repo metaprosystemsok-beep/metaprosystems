@@ -5,7 +5,7 @@
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "SELECT *\nFROM public.conciliacion\nWHERE cliente ILIKE '%{{ Table1.searchText || '' }}%'\nORDER BY \"{{ Table1.sortOrder.column || 'id' }}\" {{ Table1.sortOrder.order === \"desc\" ? \"DESC\" : \"ASC\" }}\nLIMIT {{ Table1.pageSize }}\nOFFSET {{ Table1.pageOffset }};",
+      "body": "SELECT *\nFROM public.conciliacion\nORDER BY id DESC;",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [
@@ -22,11 +22,7 @@
       "name": "metaprosystems",
       "pluginId": "postgres-plugin"
     },
-    "dynamicBindingPathList": [
-      {
-        "key": "body"
-      }
-    ],
+    "dynamicBindingPathList": [],
     "name": "Select_public_conciliacion1",
     "pageId": "CONCILIACION",
     "runBehaviour": "AUTOMATIC",

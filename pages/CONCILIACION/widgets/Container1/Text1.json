@@ -44,7 +44,7 @@
   "responsiveBehavior": "fill",
   "rightColumn": 64,
   "shouldTruncate": false,
-  "text": "{{ (Table1.tableData || []).length }}",
+  "text": "{{ Select1.selectedOptionValue ? (Table1.tableData || []).length : 0 }}",
   "textAlign": "LEFT",
   "textColor": "#ef4444",
   "topRow": 10,

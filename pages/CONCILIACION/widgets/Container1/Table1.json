@@ -701,7 +701,7 @@
   "searchKey": "",
   "serverSidePaginationEnabled": true,
   "showInlineEditingOptionDropdown": true,
-  "tableData": "{{ Select1.selectedOptionValue ? Select_public_conciliacion1.data.filter(r => r.cliente === Select1.selectedOptionValue) : Select_public_conciliacion1.data }}",
+  "tableData": "{{ JSObject1.getFilas() }}",
   "textColor": "#22c55e",
   "textSize": "0.875rem",
   "topRow": 26,
