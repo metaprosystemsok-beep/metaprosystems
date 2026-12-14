@@ -42,7 +42,7 @@
   "parentRowSpace": 10,
   "renderMode": "CANVAS",
   "responsiveBehavior": "fill",
-  "rightColumn": 15,
+  "rightColumn": 16,
   "shouldTruncate": false,
   "text": "{{ Select1.selectedOptionValue ? (Table1.tableData || []).reduce((acc, r) => acc + Number(r.monto_facturado || 0), 0) : 0 }}",
   "textAlign": "LEFT",

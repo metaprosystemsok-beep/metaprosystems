@@ -5,7 +5,7 @@
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "SELECT *\nFROM public.conciliacion\nORDER BY id DESC;",
+      "body": "SELECT *\nFROM public.conciliacion\nORDER BY fecha_movimiento DESC, id DESC;",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [
