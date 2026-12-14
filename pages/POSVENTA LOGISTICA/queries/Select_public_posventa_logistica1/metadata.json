@@ -29,7 +29,7 @@
     ],
     "name": "Select_public_posventa_logistica1",
     "pageId": "POSVENTA LOGISTICA",
-    "runBehaviour": "MANUAL",
+    "runBehaviour": "AUTOMATIC",
     "userSetOnLoad": false
   }
 }

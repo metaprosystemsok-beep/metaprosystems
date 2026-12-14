@@ -5,7 +5,7 @@
   "borderColor": "#E0DEDE",
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
   "borderWidth": "1",
-  "bottomRow": 81,
+  "bottomRow": 78,
   "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
   "cachedTableData": {},
   "canFreezeColumn": true,
@@ -50,7 +50,7 @@
     "estado_posventa",
     "EditActions1"
   ],
-  "columnUpdatedAt": 1797282839707,
+  "columnUpdatedAt": 1797283721090,
   "columnWidthMap": {},
   "customIsLoading": false,
   "customIsLoadingValue": "",
@@ -160,6 +160,9 @@
     },
     {
       "key": "primaryColumns.EditActions1.onSave"
+    },
+    {
+      "key": "onRowSelected"
     }
   ],
   "enableClientSideSearch": false,
@@ -185,6 +188,7 @@
   "needsErrorInfo": false,
   "onAddNewRowSave": "{{Insert_public_posventa_logistica1.run(() => {\n            showAlert(\"Successfully created!\");\n            Select_public_posventa_logistica1.run()\n          }, () => {\n            showAlert(\"Unable to create!\");\n          })}}",
   "onPageChange": "{{\n            Select_public_posventa_logistica2.run();\n            Total_record_public_posventa_logistica2.run()\n          }}",
+  "onRowSelected": "{{showModal(Modal1.name);}}",
   "onSearchTextChanged": "{{\n            Select_public_posventa_logistica2.run();\n            Total_record_public_posventa_logistica2.run()\n          }}",
   "onSort": "{{\n            Select_public_posventa_logistica2.run();\n            Total_record_public_posventa_logistica2.run()\n          }}",
   "originalBottomRow": 81,
@@ -602,7 +606,7 @@
       "isDiscardVisible": true,
       "isEditable": false,
       "isSaveVisible": true,
-      "isVisible": true,
+      "isVisible": false,
       "label": "numero_factura",
       "notation": "standard",
       "originalId": "numero_factura",
@@ -636,7 +640,7 @@
       "isDiscardVisible": true,
       "isEditable": false,
       "isSaveVisible": true,
-      "isVisible": true,
+      "isVisible": false,
       "label": "orden_tiendanube",
       "notation": "standard",
       "originalId": "orden_tiendanube",
@@ -722,10 +726,10 @@
   "rightColumn": 64,
   "searchKey": "",
   "serverSidePaginationEnabled": true,
-  "tableData": "{{Select_public_posventa_logistica2.data}}",
+  "tableData": "{{Select_public_posventa_logistica1.data}}",
   "textColor": "#22c55e",
   "textSize": "0.875rem",
-  "topRow": 12,
+  "topRow": 0,
   "totalRecordsCount": "{{Total_record_public_posventa_logistica2.data[0].count}}",
   "type": "TABLE_WIDGET_V2",
   "version": 2,
