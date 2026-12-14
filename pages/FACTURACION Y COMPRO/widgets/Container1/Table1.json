@@ -36,14 +36,14 @@
   "columnOrder": [
     "fecha",
     "numero_factura",
-    "cliente",
+    "proveedor",
     "importe",
     "estado",
     "origen",
     "id",
     "EditActions1"
   ],
-  "columnUpdatedAt": 1796861888593,
+  "columnUpdatedAt": 1797259833020,
   "columnWidthMap": {
     "cliente": 189,
     "estado": 176,
@@ -103,9 +103,6 @@
       "key": "primaryColumns.numero_factura.computedValue"
     },
     {
-      "key": "primaryColumns.cliente.computedValue"
-    },
-    {
       "key": "primaryColumns.importe.computedValue"
     },
     {
@@ -113,6 +110,9 @@
     },
     {
       "key": "primaryColumns.origen.computedValue"
+    },
+    {
+      "key": "primaryColumns.proveedor.computedValue"
     }
   ],
   "dynamicPropertyPathList": [
@@ -225,40 +225,6 @@
       "saveButtonColor": "{{Table1.processedTableData.map((currentRow, currentIndex) => ( (appsmith.theme.colors.primaryColor)))}}",
       "saveIconAlign": "left",
       "sticky": "right",
-      "textColor": "#22c55e",
-      "textSize": "0.875rem",
-      "thousandSeparator": true,
-      "validation": {},
-      "verticalAlignment": "CENTER",
-      "width": 150
-    },
-    "cliente": {
-      "alias": "cliente",
-      "allowCellWrapping": false,
-      "allowSameOptionsInNewRow": true,
-      "cellBackground": "#18181b",
-      "columnType": "text",
-      "computedValue": "{{(() => { const tableData = Table1.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"cliente\"])) : cliente })()}}",
-      "currencyCode": "USD",
-      "decimals": 0,
-      "enableFilter": true,
-      "enableSort": true,
-      "fontStyle": "",
-      "horizontalAlignment": "LEFT",
-      "id": "cliente",
-      "index": 4,
-      "isCellEditable": false,
-      "isCellVisible": true,
-      "isDerived": false,
-      "isDisabled": false,
-      "isDiscardVisible": true,
-      "isEditable": false,
-      "isSaveVisible": true,
-      "isVisible": true,
-      "label": "cliente",
-      "notation": "standard",
-      "originalId": "cliente",
-      "sticky": "",
       "textColor": "#22c55e",
       "textSize": "0.875rem",
       "thousandSeparator": true,
@@ -462,6 +428,40 @@
       "label": "origen",
       "notation": "standard",
       "originalId": "origen",
+      "sticky": "",
+      "textColor": "#22c55e",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "proveedor": {
+      "alias": "proveedor",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "#18181b",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = Table1.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"proveedor\"])) : proveedor })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "proveedor",
+      "index": 6,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "proveedor",
+      "notation": "standard",
+      "originalId": "proveedor",
       "sticky": "",
       "textColor": "#22c55e",
       "textSize": "0.875rem",

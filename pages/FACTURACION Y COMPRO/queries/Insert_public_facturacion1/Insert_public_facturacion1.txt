@@ -1,7 +1,7 @@
 INSERT INTO public.facturacion (
   fecha,
   numero_factura,
-  cliente,
+  proveedor,
   origen,
   estado,
   importe

@@ -1,1 +1,1 @@
-SELECT COUNT(*) from public.facturacion where cliente ilike '%{{Table1.searchText}}%';
+SELECT COUNT(*) from public.facturacion where proveedor ilike '%{{Table1.searchText}}%';

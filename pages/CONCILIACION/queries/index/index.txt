@@ -1,0 +1,2 @@
+CREATE UNIQUE INDEX IF NOT EXISTS idx_conciliacion_factura_cliente
+ON "conciliacion" (LOWER(TRIM(numero_factura)), LOWER(TRIM(cliente)));

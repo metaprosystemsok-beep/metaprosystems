@@ -2,7 +2,7 @@ UPDATE public.facturacion
 SET
   fecha = '{{ moment(DatePicker1.selectedDate || new Date()).format('YYYY-MM-DD') }}',
   numero_factura = '{{ String(Input2.text || '').trim().replace(/'/g, "''") }}',
-  cliente = '{{ String(Input3.text || '').trim().replace(/'/g, "''") }}',
+  proveedor = '{{ String(Input3.text || '').trim().replace(/'/g, "''") }}',
   origen = '{{ String(Input4.text || '').trim().replace(/'/g, "''") }}',
   estado = '{{ String(Input5.text || '').trim().replace(/'/g, "''") }}',
   importe = {{ Number(String(Input6.text || '').replace(/[^0-9.-]/g, '')) || 0 }}

@@ -5,7 +5,7 @@
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
   "bottomRow": 8,
   "boxShadow": "none",
-  "defaultText": "{{ appsmith.store.modoEdicion ? String(Table1.selectedRow.cliente ?? '') : '' }}",
+  "defaultText": "{{ appsmith.store.modoEdicion ? String(Table1.selectedRow.proveedor ?? '') : '' }}",
   "dynamicBindingPathList": [
     {
       "key": "accentColor"
@@ -26,7 +26,7 @@
   "isRequired": false,
   "isVisible": true,
   "key": "6zjorw2we3",
-  "label": "cliente",
+  "label": "proveedores",
   "labelAlignment": "left",
   "labelPosition": "Top",
   "labelStyle": "",

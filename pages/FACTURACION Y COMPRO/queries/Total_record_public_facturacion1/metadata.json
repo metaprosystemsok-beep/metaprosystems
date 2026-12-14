@@ -5,7 +5,7 @@
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "SELECT COUNT(*) from public.facturacion where cliente ilike '%{{Table1.searchText}}%';",
+      "body": "SELECT COUNT(*) from public.facturacion where proveedor ilike '%{{Table1.searchText}}%';",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [

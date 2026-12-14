@@ -2,7 +2,7 @@ SELECT
   id,
   TO_CHAR(fecha::date, 'YYYY-MM-DD') AS fecha,
   numero_factura,
-  cliente,
+  proveedor,
   origen,
   estado,
   importe
