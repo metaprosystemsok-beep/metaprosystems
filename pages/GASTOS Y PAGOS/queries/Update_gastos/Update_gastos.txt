@@ -8,6 +8,6 @@ SET
   detalle = {{ (() => { const v = ((Input3.text || '').trim() || String(Select4.selectedOptionValue || '').trim()); return v ? "'" + v.split("'").join("''") + "'" : 'NULL'; })() }},
   pagos = {{ Number(String(Input2.text || '').replace(/[^0-9.-]/g, '')) || 0 }},
   numero_orden = {{ (Input5.text || '').trim() ? "'" + (Input5.text || '').trim().split("'").join("''") + "'" : 'NULL' }},
-  importe = 0,
+  forma_pago = {{ (Input6.text || '').trim() ? "'" + (Input6.text || '').trim().replace(/'/g, "''") + "'" : 'NULL' }},
   fecha_pago = {{ DatePicker8.formattedDate ? "'" + DatePicker8.formattedDate + "'" : 'NULL' }}::date
 WHERE id = {{ Number(Tabla_gastos.selectedRow.id) }};

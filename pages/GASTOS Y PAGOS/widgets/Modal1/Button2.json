@@ -41,7 +41,7 @@
   "renderMode": "CANVAS",
   "resetFormOnClick": false,
   "responsiveBehavior": "hug",
-  "rightColumn": 61,
+  "rightColumn": 58,
   "text": "Confirmar",
   "topRow": 28,
   "type": "BUTTON_WIDGET",

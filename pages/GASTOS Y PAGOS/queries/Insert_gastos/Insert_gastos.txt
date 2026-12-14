@@ -4,7 +4,7 @@ INSERT INTO public.gastos (
   detalle,
   pagos,
   numero_orden,
-  importe,
+  forma_pago,
   fecha_pago
 )
 VALUES (
@@ -16,6 +16,6 @@ VALUES (
   {{ (() => { const v = ((Input3.text || '').trim() || String(Select4.selectedOptionValue || '').trim()); return v ? "'" + v.split("'").join("''") + "'" : 'NULL'; })() }},
   {{ Number(String(Input2.text || '').replace(/[^0-9.-]/g, '')) || 0 }},
   {{ (Input5.text || '').trim() ? "'" + (Input5.text || '').trim().split("'").join("''") + "'" : 'NULL' }},
-  0,
+  {{ (Input6.text || '').trim() ? "'" + (Input6.text || '').trim().replace(/'/g, "''") + "'" : 'NULL' }},
   {{ DatePicker8.formattedDate ? "'" + DatePicker8.formattedDate + "'" : 'NULL' }}::date
 );

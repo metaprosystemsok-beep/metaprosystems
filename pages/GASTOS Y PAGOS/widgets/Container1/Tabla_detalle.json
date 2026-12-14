@@ -39,11 +39,11 @@
     "numero_orden",
     "sector",
     "detalle",
-    "importe",
     "pagos",
+    "forma_pago",
     "EditActions1"
   ],
-  "columnUpdatedAt": 1797014465313,
+  "columnUpdatedAt": 1797256049197,
   "columnWidthMap": {
     "detalle": 111,
     "fecha": 110,
@@ -95,9 +95,6 @@
       "key": "primaryColumns.numero_orden.computedValue"
     },
     {
-      "key": "primaryColumns.importe.computedValue"
-    },
-    {
       "key": "primaryColumns.pagos.computedValue"
     },
     {
@@ -105,6 +102,9 @@
     },
     {
       "key": "primaryColumns.sector.computedValue"
+    },
+    {
+      "key": "primaryColumns.forma_pago.computedValue"
     }
   ],
   "dynamicPropertyPathList": [
@@ -319,21 +319,21 @@
       "verticalAlignment": "CENTER",
       "width": 150
     },
-    "importe": {
-      "alias": "importe",
+    "forma_pago": {
+      "alias": "forma_pago",
       "allowCellWrapping": false,
       "allowSameOptionsInNewRow": true,
       "cellBackground": "#18181b",
       "columnType": "text",
-      "computedValue": "{{(() => { const tableData = Tabla_detalle.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"importe\"])) : importe })()}}",
+      "computedValue": "{{(() => { const tableData = Tabla_detalle.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"forma_pago\"])) : forma_pago })()}}",
       "currencyCode": "USD",
       "decimals": 0,
       "enableFilter": true,
       "enableSort": true,
       "fontStyle": "",
       "horizontalAlignment": "LEFT",
-      "id": "importe",
-      "index": 3,
+      "id": "forma_pago",
+      "index": 4,
       "isCellEditable": false,
       "isCellVisible": true,
       "isDerived": false,
@@ -341,10 +341,10 @@
       "isDiscardVisible": true,
       "isEditable": false,
       "isSaveVisible": true,
-      "isVisible": false,
-      "label": "importe",
+      "isVisible": true,
+      "label": "forma_pago",
       "notation": "standard",
-      "originalId": "importe",
+      "originalId": "forma_pago",
       "sticky": "",
       "textColor": "#ef4444",
       "textSize": "0.875rem",

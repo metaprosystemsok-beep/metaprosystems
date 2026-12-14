@@ -39,11 +39,11 @@
     "numero_orden",
     "sector",
     "detalle",
-    "importe",
     "pagos",
-    "id"
+    "id",
+    "forma_pago"
   ],
-  "columnUpdatedAt": 1797009849473,
+  "columnUpdatedAt": 1797255997540,
   "columnWidthMap": {
     "detalle": 141.00000000000003,
     "fecha": 107,
@@ -97,10 +97,10 @@
       "key": "primaryColumns.numero_orden.computedValue"
     },
     {
-      "key": "primaryColumns.importe.computedValue"
+      "key": "primaryColumns.fecha_pago.computedValue"
     },
     {
-      "key": "primaryColumns.fecha_pago.computedValue"
+      "key": "primaryColumns.forma_pago.computedValue"
     }
   ],
   "dynamicPropertyPathList": [
@@ -267,6 +267,40 @@
       "verticalAlignment": "CENTER",
       "width": 150
     },
+    "forma_pago": {
+      "alias": "forma_pago",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "#18181b",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = Tabla_gastos.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"forma_pago\"])) : forma_pago })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "forma_pago",
+      "index": 6,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "forma_pago",
+      "notation": "standard",
+      "originalId": "forma_pago",
+      "sticky": "",
+      "textColor": "#22c55e",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
     "id": {
       "alias": "id",
       "allowCellWrapping": false,
@@ -292,40 +326,6 @@
       "label": "id",
       "notation": "standard",
       "originalId": "id",
-      "sticky": "",
-      "textColor": "#22c55e",
-      "textSize": "0.875rem",
-      "thousandSeparator": true,
-      "validation": {},
-      "verticalAlignment": "CENTER",
-      "width": 150
-    },
-    "importe": {
-      "alias": "importe",
-      "allowCellWrapping": false,
-      "allowSameOptionsInNewRow": true,
-      "cellBackground": "#18181b",
-      "columnType": "text",
-      "computedValue": "{{(() => { const tableData = Tabla_gastos.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"importe\"])) : importe })()}}",
-      "currencyCode": "USD",
-      "decimals": 0,
-      "enableFilter": true,
-      "enableSort": true,
-      "fontStyle": "",
-      "horizontalAlignment": "LEFT",
-      "id": "importe",
-      "index": 6,
-      "isCellEditable": false,
-      "isCellVisible": true,
-      "isDerived": false,
-      "isDisabled": false,
-      "isDiscardVisible": true,
-      "isEditable": false,
-      "isSaveVisible": true,
-      "isVisible": false,
-      "label": "importe",
-      "notation": "standard",
-      "originalId": "importe",
       "sticky": "",
       "textColor": "#22c55e",
       "textSize": "0.875rem",

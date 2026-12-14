@@ -36,6 +36,7 @@
   "columnOrder": [
     "id",
     "id_referencia",
+    "fecha_movimiento",
     "numero_factura",
     "cliente",
     "tipo_movimiento",
@@ -44,14 +45,14 @@
     "saldo_pendiente",
     "estado_conciliacion",
     "medio_pago",
-    "fecha_movimiento",
     "notas",
     "creado_en",
     "EditActions1"
   ],
-  "columnUpdatedAt": 1797022240535,
+  "columnUpdatedAt": 1797252648357,
   "columnWidthMap": {
     "cliente": 138,
+    "fecha_movimiento": 163,
     "id": 74,
     "id_referencia": 132,
     "tipo_movimiento": 144

@@ -7,7 +7,7 @@ SELECT DISTINCT
       THEN TRIM(detalle)
     ELSE ''
   END AS detalle,
-  importe,
+  forma_pago,
   pagos,
   CASE
     WHEN fecha_pago IS NOT NULL THEN to_char(CAST(fecha_pago AS DATE), 'YYYY-MM-DD')
