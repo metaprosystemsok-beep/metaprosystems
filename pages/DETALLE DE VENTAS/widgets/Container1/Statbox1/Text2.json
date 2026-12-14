@@ -41,7 +41,7 @@
   "shouldTruncate": false,
   "text": "COSTO OPERATIVO",
   "textAlign": "LEFT",
-  "textColor": "#22c55e",
+  "textColor": "#ef4444",
   "topRow": 0,
   "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
   "type": "TEXT_WIDGET",

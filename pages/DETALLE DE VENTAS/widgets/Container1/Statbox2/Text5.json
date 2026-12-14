@@ -14,9 +14,6 @@
       "key": "borderRadius"
     },
     {
-      "key": "textColor"
-    },
-    {
       "key": "text"
     }
   ],
@@ -47,7 +44,7 @@
   "shouldTruncate": false,
   "text": "{{ facturacion_neta.data[0].total || 0 }}",
   "textAlign": "LEFT",
-  "textColor": "{{appsmith.theme.colors.primaryColor}}",
+  "textColor": "#22c55e",
   "topRow": 5,
   "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
   "type": "TEXT_WIDGET",

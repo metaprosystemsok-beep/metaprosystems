@@ -44,7 +44,7 @@
   "shouldTruncate": false,
   "text": "{{ ganancia_bruta.data[0].total || 0 }}",
   "textAlign": "LEFT",
-  "textColor": "#22c55e",
+  "textColor": "#eab308",
   "topRow": 5,
   "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
   "type": "TEXT_WIDGET",

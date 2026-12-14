@@ -41,7 +41,7 @@
   "shouldTruncate": false,
   "text": "GANANCIA BRUTA",
   "textAlign": "LEFT",
-  "textColor": "#22c55e",
+  "textColor": "#eab308",
   "topRow": 0,
   "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
   "type": "TEXT_WIDGET",
